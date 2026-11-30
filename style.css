@@ -43,3 +43,10 @@ nav.docs a { background: #fff; border: 1.5px solid #0f0f14; border-radius: 12px;
 .chip b { display: block; }
 .chip span { color: var(--muted); font-size: 14.5px; }
 .dot { flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--gold); border: 2px solid #0f0f14; display: grid; place-items: center; font-weight: 900; }
+
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; margin: 14px 0; }
+figure.shot { margin: 0; }
+figure.shot img { display: block; width: 100%; height: auto; border-radius: 16px; border: 2px solid #0f0f14; background: #0f0f14; }
+figure.shot.wide { margin: 14px 0; }
+figure.shot.wide img { border-radius: 14px; background: #fff; }
+figure.shot figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; text-align: center; }
